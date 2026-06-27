@@ -1,17 +1,17 @@
-# Pipeline ETL para indicadores da PNAD Contínua
+# Pipeline ETL para indicadores da PNAD Contínua 📊
 
-Este repositório contém a solução para a Atividade Individual de Extração de Dados da Pesquisa Nacional por Amostra de Domicílios Contínua Trimestral (PNAD Contínua), com foco em coletar indicadores de empregabilidade a partir da API de agregados do Instituto Brasileiro de Geografia e Estatística (IBGE), transformando os dados em um formato estruturado e armazenando-os no MongoDB Atlas.
+Este repositório contém a solução para a Atividade Individual de Extração de Dados da Pesquisa Nacional por Amostra de Domicílios Contínua Trimestral (PNAD Contínua), com foco em coletar indicadores de empregabilidade a partir da API de agregados do Instituto Brasileiro de Geografia e Estatística (IBGE), transformando os dados em um formato estruturado e armazenando-os no MongoDB Atlas. 🚀
 
-## Autor
+## Autor ✍️
 
 Projeto desenvolvido por Isabela Karla para a AV2 da cadeira de Engenharia de Dados e BigData do 5º período de ADS na CESAR School. 
 
-## Objetivo
+## Objetivo 🎯
 
 O objetivo deste projeto é automatizar a extração de dados públicos da API de agregados do IBGE, realizar o tratamento mínimo dos dados e carregá-los em um banco de dados NoSQL (MongoDB Atlas) de forma estruturada e modularizada.
-O objetivo principal é automatizar a extração de indicadores econômicos para futuras análises.
+O objetivo principal é automatizar a extração de indicadores econômicos para futuras análises. 📈
 
-## O que o projeto faz
+## O que o projeto faz ⚙️
 
 O script executa as seguintes etapas:
 
@@ -21,7 +21,7 @@ O script executa as seguintes etapas:
 4. Processa a estrutura JSON retornada pela API.
 5. Salva os dados em coleções do MongoDB utilizando atualização com upsert.
 
-## Variáveis e Dimensões Extraídas
+## Variáveis e Dimensões Extraídas 🧾
 
 O projeto consome a **Tabela 4093** da API do IBGE e coleta as seguintes variáveis:
 - **4099**: Taxa de desocupação
@@ -45,13 +45,13 @@ Cada variável é processada e armazenada em sua respectiva coleção (`taxa_des
 }
 ```
 
-## Estrutura do projeto
+## Estrutura do projeto 🗂️
 
 - [main.py](main.py): contém a lógica completa do pipeline ETL.
 - [.env](.env): armazena a URI de conexão com o MongoDB e outras configurações sensíveis.
 - [README.md](README.md): documentação do projeto.
 
-## Requisitos
+## Requisitos ✅
 
 Para executar o projeto, é necessário ter instalado:
 
@@ -62,7 +62,7 @@ Para executar o projeto, é necessário ter instalado:
   - python-dotenv
   - certifi
 
-## Instalação das dependências
+## Instalação das dependências 📦
 
 No terminal, execute:
 
@@ -70,7 +70,7 @@ No terminal, execute:
 pip install requests pymongo python-dotenv certifi
 ```
 
-## Configuração do ambiente
+## Configuração do ambiente 🔧
 
 Crie um arquivo [.env](.env) com a seguinte estrutura:
 
@@ -81,7 +81,7 @@ DB_NAME=pnad_continua
 
 A variável MONGO_URI é obrigatória para a conexão com o MongoDB Atlas.
 
-## Como executar
+## Como executar ▶️
 
 Na pasta do projeto, execute:
 
@@ -91,7 +91,7 @@ python main.py
 
 O script iniciará o pipeline, tentará conectar ao MongoDB, buscará os dados no IBGE e salvará os registros nas coleções correspondentes.
 
-## Fluxo de execução
+## Fluxo de execução 🔄
 
 O fluxo segue a lógica abaixo:
 
@@ -99,8 +99,10 @@ O fluxo segue a lógica abaixo:
 - Transformação: leitura e organização dos dados retornados;
 - Carregamento: inserção ou atualização dos registros no MongoDB.
 
-## Observações
+## Observações 💡
 
 - O código foi desenvolvido com foco em simplicidade e didática, seguindo uma abordagem básica de pipeline ETL.
 - A gravação no banco utiliza o método upsert, o que evita duplicidade quando o script é executado mais de uma vez.
 - O projeto depende de acesso à internet e de uma configuração válida do MongoDB Atlas.
+
+<div align="center"> feito com amor por Bela <3 </div>
